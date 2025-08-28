@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pure Focus - Clean Minimalist Landing</title>
+    <meta
+      name="description"
+      content="Experience clarity like never before. Clean design meets powerful functionality in a minimalist interface that puts your content first."
+    />
+    <meta name="author" content="Pure Focus" />
+    <meta
+      name="keywords"
+      content="minimalist, clean design, landing page, modern, pure focus"
+    />
+
+    <meta property="og:title" content="Pure Focus - Clean Minimalist Landing" />
+    <meta
+      property="og:description"
+      content="Experience clarity like never before. Clean design meets powerful functionality in a minimalist interface that puts your content first."
+    />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              background: "hsl(0 0% 100%)",
+              foreground: "hsl(220 15% 20%)",
+              primary: "hsl(240 73% 59%)",
+              "primary-foreground": "hsl(0 0% 100%)",
+              "primary-glow": "hsl(240 100% 80%)",
+              secondary: "hsl(220 14% 96%)",
+              "secondary-foreground": "hsl(220 15% 20%)",
+              muted: "hsl(220 14% 96%)",
+              "muted-foreground": "hsl(220 9% 46%)",
+              accent: "hsl(265 85% 47%)",
+              "accent-foreground": "hsl(0 0% 100%)",
+              border: "hsl(220 13% 91%)",
+              ring: "hsl(240 73% 59%)",
+            },
+            backgroundImage: {
+              "gradient-primary":
+                "linear-gradient(135deg, hsl(240 73% 59%), hsl(265 85% 47%))",
+              "gradient-hero":
+                "linear-gradient(180deg, hsl(0 0% 100%), hsl(220 14% 98%))",
+            },
+            boxShadow: {
+              glow: "0 20px 60px -10px hsl(240 73% 59% / 0.3)",
+            },
+            animation: {
+              "fade-in": "fadeIn 1s ease-out",
+              "slide-up": "slideUp 1s ease-out 0.2s both",
+              glow: "glow 2s ease-in-out infinite alternate",
+            },
+            keyframes: {
+              fadeIn: {
+                "0%": { opacity: "0", transform: "translateY(20px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+              slideUp: {
+                "0%": { opacity: "0", transform: "translateY(30px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+              glow: {
+                "0%": { boxShadow: "0 20px 60px -10px hsl(240 73% 59% / 0.3)" },
+                "100%": {
+                  boxShadow: "0 25px 80px -5px hsl(240 73% 59% / 0.5)",
+                },
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-gradient-hero">
+    <main class="min-h-screen">
+      <!-- Hero Section -->
+      <section
+        class="flex flex-col items-center justify-center min-h-screen px-4 py-20"
+      >
+        <div class="max-w-6xl mx-auto text-center space-y-8">
+          <!-- Hero Image -->
+          <div class="animate-fade-in">
+            <img
+              src="https://images.pexels.com/photos/4252526/pexels-photo-4252526.jpeg?cs=srgb&dl=pexels-edward-jenner-4252526.jpg&fm=jpg"
+              alt="Modern abstract hero design"
+              class="mx-auto rounded-3xl shadow-2xl max-w-4xl w-full h-auto"
+            />
+          </div>
+
+          <!-- Hero Content -->
+          <div class="space-y-6 animate-slide-up max-w-4xl mx-auto">
+            <h1
+              class="text-5xl md:text-7xl font-bold bg-gradient-primary bg-clip-text text-transparent leading-tight"
+            >
+              Pure Focus
+            </h1>
+
+            <p
+              class="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed"
+            >
+              Experience clarity like never before. Clean design meets powerful
+              functionality in a minimalist interface that puts your content
+              first.
+            </p>
+
+            <!-- CTA Button -->
+            <div class="pt-4">
+              <button
+                id="ctaButton"
+                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-lg font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-14 px-12 bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg border-2 border-primary-glow/30 hover:border-primary-glow/50 duration-300 animate-glow hover:scale-105"
+              >
+                Get Started Today
+              </button>
+            </div>
+          </div>
+
+          <!-- Subtle accent elements -->
+          <div
+            class="flex justify-center space-x-4 pt-8 animate-fade-in opacity-60"
+          >
+            <div class="w-2 h-2 bg-primary rounded-full"></div>
+            <div class="w-2 h-2 bg-accent rounded-full"></div>
+            <div class="w-2 h-2 bg-primary rounded-full"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      // Add click handler for CTA button
+      document
+        .getElementById("ctaButton")
+        .addEventListener("click", function () {
+          console.log("CTA clicked!");
+          // Add your action here
+          alert("Welcome to Pure Focus!");
+        });
+
+      // Add some interactive hover effects
+      const button = document.getElementById("ctaButton");
+      button.addEventListener("mouseenter", function () {
+        this.style.transform = "scale(1.05)";
+      });
+      button.addEventListener("mouseleave", function () {
+        this.style.transform = "scale(1)";
+      });
+    </script>
+  </body>
+</html>
